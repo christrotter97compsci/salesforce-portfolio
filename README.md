@@ -1,5 +1,8 @@
 # salesforce-portfolio
 
+# My Data Model in Schema Builder with all of the custom objects, their fields, and relationships
+<img width="857" height="628" alt="Screenshot (382)" src="https://github.com/user-attachments/assets/16f7ab61-ac90-4a9c-851a-820d9384134d" />
+
 # How I adjusted the Organization-Wide Defaults
 I went to "Sharing Setting" and adjusted the settings for the "Volunteer" and "Event" custom objects. I set both objects to Public Read Only for the Default Internal Access, but for the Default External Access, I set Event to "Public Read Only" and Volunteer to "Private" as those details are only internal.
 
