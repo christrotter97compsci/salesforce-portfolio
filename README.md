@@ -1,5 +1,22 @@
 # salesforce-portfolio
 
+# The custom objects made for this project.
+Volunteer
+Event
+Shift
+
+# The fields and relationships for all objects
+- Volunteer
+  <img width="1678" height="777" alt="Screenshot (385)" src="https://github.com/user-attachments/assets/3c7b88f9-bf8c-49a5-ad29-82ba9e826cff" />
+
+- Event
+  <img width="1678" height="780" alt="Screenshot (386)" src="https://github.com/user-attachments/assets/a0daf57a-e04f-4766-8c56-c426cd1d159f" />
+
+- Shift
+  <img width="1649" height="761" alt="Screenshot (387)" src="https://github.com/user-attachments/assets/34626110-ac95-4573-8bef-7a168fd1df69" />
+
+There is Master-Detail relationship between Event and Shift, and a Lookup relationship between Volunteer and Shift
+
 # My Data Model in Schema Builder with all of the custom objects, their fields, and relationships
 <img width="857" height="628" alt="Screenshot (382)" src="https://github.com/user-attachments/assets/16f7ab61-ac90-4a9c-851a-820d9384134d" />
 
