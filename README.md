@@ -1,9 +1,9 @@
 # salesforce-portfolio
 
 # The custom objects made for this project.
-Volunteer
-Event
-Shift
+- Volunteer
+- Event
+- Shift
 
 # The fields and relationships for all objects
 - Volunteer
