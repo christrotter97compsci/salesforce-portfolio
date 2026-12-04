@@ -20,6 +20,18 @@ There is Master-Detail relationship between Event and Shift, and a Lookup relati
 # My Data Model in Schema Builder with all of the custom objects, their fields, and relationships
 <img width="857" height="628" alt="Screenshot (382)" src="https://github.com/user-attachments/assets/16f7ab61-ac90-4a9c-851a-820d9384134d" />
 
+# Volunteer Record Page Example
+<img width="1129" height="629" alt="Screenshot (388)" src="https://github.com/user-attachments/assets/e34881bb-da62-4f4d-9930-c4360f87154b" />
+
+# Profiles and Permission sets created
+Profiles
+- Volunteer Coordinator
+- Volunteer Role
+
+Permission Sets
+- Volunteer Coordinator Permission Set
+- Volunteer Role Permission Set
+  
 # How I adjusted the Organization-Wide Defaults
 I went to "Sharing Setting" and adjusted the settings for the "Volunteer" and "Event" custom objects. I set both objects to Public Read Only for the Default Internal Access, but for the Default External Access, I set Event to "Public Read Only" and Volunteer to "Private" as those details are only internal.
 
