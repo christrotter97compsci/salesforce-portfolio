@@ -42,6 +42,14 @@ I made two roles: Volunteer Manager and Working Volunteer. The "Volunteer Manage
 For the Event Object, I made a sharing rule called "Event Details." This rule contains the details of the event that is being coordinated and is shared with the Volunteer Manager.
 For the Volunteer Object, I made a sharing rule called "How Event Task Completed." This rule shows how the volunteer completed task given to them at the event. It owned by the Working Volunteer and is shared with the Volunteer Manager.
 
+# 2 Flows were made:
+- Sign Up For A Shift (Screen Flow)
+  *Work in progress
+
+- Shift Status Update (Record-Triggered Flow)
+  <img width="1898" height="901" alt="Screenshot (380)" src="https://github.com/user-attachments/assets/69ce3685-3c5e-416d-9392-bac74991e08f" />
+  This flow is designed to update the status of a shift as well as emailing the coordinator if a shift is full.
+  
 # How I debugged a record-triggered flow
 1. Deliberately broke the flow by changing the field value in the "Get The Coordinator" element to Create ID, which is the incorrect field.
 2. Clicked Debug at the top, which brings up a debug panel on the left side of the screen.
